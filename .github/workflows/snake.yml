@@ -18,7 +18,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
@@ -36,10 +36,14 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git switch --orphan output
-          git rm -rf .
+          git rm -rf --ignore-unmatch .
           cp -R dist/. .
           rm -rf dist
 
           git add -A
+          if git diff --cached --quiet; then
+            echo "Snake output is unchanged"
+            exit 0
+          fi
           git commit -m "Update contribution snake"
           git push --force origin output
