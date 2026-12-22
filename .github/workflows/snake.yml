@@ -18,10 +18,9 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
-          persist-credentials: true
 
       - name: Generate snake animation
         uses: Platane/snk@v3
@@ -36,11 +35,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git branch -D output || true
           git switch --orphan output
-
           git rm -rf .
-
           cp -R dist/. .
           rm -rf dist
 
