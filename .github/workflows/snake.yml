@@ -22,24 +22,31 @@ jobs:
         with:
           github_user_name: Dexter09-png
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%23ff1744&color_dots=%23eeeeee,%23a7f3d0,%2300cc66,%2300ff66,%23baffc9
-            dist/github-contribution-grid-snake-dark.svg?color_snake=%23ff1744&color_dots=%23161b22,%2300472b,%23008746,%2300cc66,%2300ff66
-
+            dist/github-contribution-grid-snake.svg?color_snake=%23ff1744&color_dots=%23d8f5e3,%23a7f3d0,%2300cc66,%2300ff66,%23baffc9
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23ff1744&color_dots=%230b3d24,%23006b38,%2300a84f,%2300df65,%237cffad
 
       - name: Publish animation
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          set -e
+
           publish_dir="$(mktemp -d)"
           trap 'rm -rf "$publish_dir"' EXIT
 
           cp -R dist/. "$publish_dir/"
+
           git -C "$publish_dir" init --object-format=sha256
           git -C "$publish_dir" config user.name "github-actions[bot]"
           git -C "$publish_dir" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           git -C "$publish_dir" add -A
           git -C "$publish_dir" commit -m "Update contribution snake"
+
           git -C "$publish_dir" remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+
           auth_header="$(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 -w0)"
-          git -C "$publish_dir" -c "http.extraheader=AUTHORIZATION: basic $auth_header" \
+
+          git -C "$publish_dir" \
+            -c "http.extraheader=AUTHORIZATION: basic $auth_header" \
             push --force origin HEAD:refs/heads/output
