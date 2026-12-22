@@ -1,0 +1,35 @@
+SANITA'S ANIMATED GITHUB PROFILE — INSTALLATION
+
+1) Create or confirm the special profile repository:
+   Repository name MUST exactly match your GitHub username: Dexter09-png
+   Set it to Public.
+
+2) Upload these files/folders to the repository root:
+   README.md
+   assets/matrix-cyberpunk-banner.gif
+   assets/terminal-boot.gif
+   .github/workflows/snake.yml
+
+3) Commit to the main branch.
+
+4) Open the repository's Settings > Actions > General.
+   Under Workflow permissions, select "Read and write permissions", then Save.
+   (The workflow also declares contents: write.)
+
+5) Open the Actions tab and run "Generate contribution snake" once using
+   Run workflow. It will also refresh daily at 00:00 UTC.
+
+6) After the first successful run, the output branch will be created and
+   the snake image will appear in the README.
+
+7) Pin your best 4–6 repositories on your GitHub profile.
+
+NOTES
+- The two GIF assets are included locally, so they do not depend on a third-party
+  GIF host.
+- GitHub README does not execute arbitrary JavaScript/CSS. The effects here use
+  GIF image assets, remote image endpoints for stats, and a GitHub Action.
+- Stats/streak images depend on third-party services and may occasionally be
+  unavailable or rate-limited.
+- Update the project list and social links to match your current public repos.
+- If your default branch is not main, change the push branch in snake.yml.
