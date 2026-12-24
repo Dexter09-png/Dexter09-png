@@ -1,84 +1,184 @@
 <div align="center">
 
-<img src="assets/matrix-hero.gif" width="100%" alt="Matrix rain with red glitch title">
+<img src="assets/01-matrix-identity.gif" width="100%" alt="Matrix rain and red-glitch SANITA_GAIKWAD.exe identity">
 
-<img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY-ff1744?style=flat-square&labelColor=080b0d">
-<img src="https://img.shields.io/badge/STACK-PYTHON_%7C_CPP_%7C_JS-00ff66?style=flat-square&labelColor=080b0d">
-<img src="https://img.shields.io/badge/STATUS-LEARNING_&_BUILDING-ff1744?style=flat-square&labelColor=080b0d">
+<p>
+  <img src="https://img.shields.io/badge/ACCESS-GRANTED-00ff73?style=for-the-badge&labelColor=05090a">
+  <img src="https://img.shields.io/badge/DOMAIN-CYBERSECURITY-ff1c46?style=for-the-badge&labelColor=05090a">
+  <img src="https://img.shields.io/badge/STATUS-BUILDING-00ff73?style=for-the-badge&labelColor=05090a">
+</p>
 
-**B.Sc. IT graduate · Cybersecurity · Software development**
+### `BUILD  //  BREAK  //  UNDERSTAND  //  SECURE`
+
+**B.Sc. IT Graduate** · Cybersecurity & Software Development
 
 </div>
 
-<img src="assets/scanline.gif" width="100%" alt="Animated scanline">
+<img src="assets/06-scanline-divider.gif" width="100%" alt="Animated red and green scanline divider">
 
-### `01 / ABOUT`
+<table>
+<tr>
+<td width="58%" valign="top">
 
-I’m a B.Sc. IT graduate interested in how software works, where it breaks, and how to make it safer.
+### `01  /  OPERATOR PROFILE`
 
-Most of my work sits around Python, cybersecurity and small practical applications. I’m especially interested in application security, network security, ethical hacking and automation.
+I'm a B.Sc. IT graduate drawn to the space where software engineering meets security.
 
-I learn best by getting hands-on: writing code, testing it, fixing what breaks, and documenting what I figure out.
+I like understanding what happens beneath the interface: how applications handle input, how data moves, where assumptions fail, and how small tools can make technical work easier.
 
-### `02 / CURRENT INTERESTS`
+My approach is practical: build something, test it, inspect the result, fix what breaks, and keep learning.
 
-<img align="right" src="assets/radar-sweep.gif" width="310" alt="Animated radar scan">
-
-- Application and web security
-- Network security fundamentals
-- Ethical hacking in controlled labs
-- Python scripting and automation
+**Primary interests**
+- Application & web security
+- Network security
+- Ethical hacking in authorised labs
+- Python tooling & automation
 - Software development
 
-<br clear="right">
+</td>
+<td width="42%" valign="middle" align="center">
 
-### `03 / TOOLS I USE`
+<img src="assets/02-security-core.gif" width="100%" alt="Animated security radar core">
+
+</td>
+</tr>
+</table>
+
+### `02  /  TOOLCHAIN`
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,linux,git,github,vscode,mongodb,mysql,flask&theme=dark&perline=6" alt="Technology and tools">
+
+<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,linux,git,github,vscode,mongodb,mysql,flask&theme=dark&perline=6" alt="Python, C++, JavaScript, HTML, CSS, Linux, Git, GitHub, VS Code, MongoDB, MySQL and Flask">
+
 </div>
 
-### `04 / SELECTED WORK`
+<p align="center">
+  <code>PYTHON</code> &nbsp; <code>C++</code> &nbsp; <code>JAVASCRIPT</code> &nbsp;
+  <code>LINUX</code> &nbsp; <code>GIT</code> &nbsp; <code>MONGODB</code> &nbsp;
+  <code>MYSQL</code> &nbsp; <code>FLASK</code> &nbsp; <code>TKINTER</code>
+</p>
 
-A few projects from my repositories. Each one represents something I wanted to understand by building it.
+<img src="assets/06-scanline-divider.gif" width="100%" alt="Animated divider">
 
-| Project | What I worked on |
-|---|---|
-| [File Integrity Checker](https://github.com/Dexter09-png/FILE-INTEGRITY-CHECKER) | Comparing SHA-256 file hashes to identify changes or mismatches. |
-| [Web Application Vulnerability Scanner](https://github.com/Dexter09-png/WEB-APPLICATION-VULNERABILITY-SCANNER) | A Python learning project exploring web inputs and common vulnerability checks. |
-| [Penetration Testing Toolkit](https://github.com/Dexter09-png/PENETRATION-TESTING-TOOLKIT) | A local Flask login lab, password-testing demonstration and port-scanning utilities. |
-| [Advanced Encryption Tool](https://github.com/Dexter09-png/ADVANCED-ENCRYPTION-TOOL) | Python file encryption/decryption using AES-256-CBC and password-based key derivation. |
-| [Doctor Appointment Scheduler](https://github.com/Dexter09-png/doctor-appointment-scheduler) | Tkinter + MongoDB CRUD application for managing appointments. |
-| [CI/CD Demo](https://github.com/Dexter09-png/ci-cd-demo) | Flask app with GitHub Actions automation and AWS Elastic Beanstalk deployment workflow. |
+### `03  /  FIELD PROJECTS`
 
-<sub>These are learning and portfolio projects. Security testing should only be performed on systems you own or have explicit permission to assess.</sub>
+> Selected builds from the lab. Each repository is a practical exercise in understanding a specific problem — not a claim of production-grade security.
 
-### `05 / TERMINAL LOG`
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<img src="assets/terminal-session.gif" width="100%" alt="Animated terminal session">
+**[01 — FILE INTEGRITY CHECKER](https://github.com/Dexter09-png/FILE-INTEGRITY-CHECKER)**
 
-### `06 / GITHUB ACTIVITY`
+`PYTHON` `SHA-256`
+
+A file-integrity utility that uses cryptographic hashing to identify unexpected file changes.
+
+</td>
+<td width="50%" valign="top">
+
+**[02 — WEB APPLICATION VULNERABILITY SCANNER](https://github.com/Dexter09-png/WEB-APPLICATION-VULNERABILITY-SCANNER)**
+
+`PYTHON` `WEB SECURITY`
+
+A learning-focused scanner for exploring common web application weaknesses and security checks.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[03 — PENETRATION TESTING TOOLKIT](https://github.com/Dexter09-png/PENETRATION-TESTING-TOOLKIT)**
+
+`PYTHON` `FLASK` `NETWORKING`
+
+A collection of controlled-lab utilities for learning about security testing, login workflows and network inspection.
+
+</td>
+<td width="50%" valign="top">
+
+**[04 — ADVANCED ENCRYPTION TOOL](https://github.com/Dexter09-png/ADVANCED-ENCRYPTION-TOOL)**
+
+`PYTHON` `AES-256`
+
+A file and text encryption/decryption project exploring AES-based cryptography and password-derived keys.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[05 — DOCTOR APPOINTMENT SCHEDULER](https://github.com/Dexter09-png/doctor-appointment-scheduler)**
+
+`PYTHON` `TKINTER` `MONGODB`
+
+A desktop appointment-management application with database-backed create, view, update and delete operations.
+
+</td>
+<td width="50%" valign="top">
+
+**[06 — CI/CD DEMO](https://github.com/Dexter09-png/ci-cd-demo)**
+
+`PYTHON` `FLASK` `GITHUB ACTIONS`
+
+A sample Flask application demonstrating an automated CI/CD workflow.
+
+</td>
+</tr>
+</table>
+
+<p align="center"><sub>Security tools and experiments are intended for systems and environments where testing is authorised.</sub></p>
+
+### `04  /  LIVE CONSOLE`
+
+<img src="assets/03-terminal-boot.gif" width="100%" alt="Animated terminal boot sequence">
+
+### `05  /  SIGNAL MONITOR`
+
+<img src="assets/04-packet-trace.gif" width="100%" alt="Animated packet signal trace">
+
+<img src="assets/05-circuit-grid.gif" width="100%" alt="Animated green and red circuit grid">
+
+### `06  /  GITHUB TELEMETRY`
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Dexter09-png&show_icons=true&hide_border=true&bg_color=080b0d&title_color=ff1744&icon_color=00ff66&text_color=c9d1d9&ring_color=00ff66" height="165" alt="GitHub statistics">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dexter09-png&layout=compact&hide_border=true&bg_color=080b0d&title_color=ff1744&text_color=c9d1d9" height="165" alt="Most used languages">
-</div>
 
-### `07 / CONTRIBUTION TRACE`
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/Dexter09-png/Dexter09-png/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake">
-</div>
-
-<img src="assets/scanline.gif" width="100%" alt="Animated scanline">
-
-### `08 / FIND ME`
-
-<div align="center">
-<a href="https://github.com/Dexter09-png"><img src="https://img.shields.io/badge/GitHub-080b0d?style=for-the-badge&logo=github&logoColor=00ff66"></a>
-<a href="https://www.linkedin.com/in/sanita-g-588673415/"><img src="https://img.shields.io/badge/LinkedIn-080b0d?style=for-the-badge&logo=linkedin&logoColor=ff1744"></a>
+<img src="https://github-readme-stats.vercel.app/api?username=Dexter09-png&show_icons=true&hide_border=true&bg_color=05090a&title_color=ff1c46&icon_color=00ff73&text_color=c9d1d9&ring_color=00ff73" height="170" alt="GitHub profile statistics">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dexter09-png&layout=compact&hide_border=true&bg_color=05090a&title_color=ff1c46&text_color=c9d1d9" height="170" alt="Most used languages">
 
 <br>
 
-`keep learning. keep testing. stay curious.`
+<img src="https://streak-stats.demolab.com?user=Dexter09-png&hide_border=true&background=05090a&ring=00ff73&fire=ff1c46&currStreakLabel=ff1c46&sideLabels=c9d1d9&dates=8b949e&currStreakNum=00ff73&sideNums=00ff73" width="90%" alt="GitHub contribution streak">
+
+</div>
+
+### `07  /  CONTRIBUTION MATRIX`
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Dexter09-png/Dexter09-png/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake">
+
+</div>
+
+<img src="assets/06-scanline-divider.gif" width="100%" alt="Animated divider">
+
+### `08  /  ESTABLISH CONNECTION`
+
+<div align="center">
+
+<a href="https://github.com/Dexter09-png">
+  <img src="https://img.shields.io/badge/GITHUB-DEXTER09--PNG-00ff73?style=for-the-badge&logo=github&logoColor=00ff73&labelColor=05090a">
+</a>
+<a href="https://www.linkedin.com/in/sanita-g-588673415/">
+  <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-ff1c46?style=for-the-badge&logo=linkedin&logoColor=ff1c46&labelColor=05090a">
+</a>
+
+<br><br>
+
+`[ SESSION OPEN ]` &nbsp; ` [ KEEP BUILDING ]` &nbsp; `[ STAY CURIOUS ]`
+
+<br>
+
+<sub>NO SHORTCUTS. NO FAKE SIGNALS. JUST THE WORK.</sub>
+
 </div>
